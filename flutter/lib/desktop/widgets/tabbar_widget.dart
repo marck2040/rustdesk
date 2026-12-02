@@ -652,9 +652,11 @@ class _DesktopTabState extends State<DesktopTab>
                           child: loadIcon(16),
                         ),
                         Offstage(
-                            offstage: !showTitle,
+                            offstage: !(showTitle ||
+                                tabType == DesktopTabType.main ||
+                                tabType == DesktopTabType.install),
                             child: const Text(
-                              "RustDesk",
+                              "CodigoNeura Soporte",
                               style: TextStyle(fontSize: 13),
                             ).marginOnly(left: 2))
                       ]).marginOnly(
